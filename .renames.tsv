@@ -62,3 +62,5 @@ cohort-44/tpl-dhcpVol_cohort-44_desc-structures_dseg.nii.gz	cohort-44/tpl-dhcpVo
 cohort-44/tpl-dhcpVol_cohort-44_desc-structures_probseg.nii.gz	cohort-44/tpl-dhcpVol_cohort-44_res-1_desc-structures_probseg.nii.gz
 cohort-44/tpl-dhcpVol_cohort-44_desc-tissues_dseg.nii.gz	cohort-44/tpl-dhcpVol_cohort-44_res-1_desc-tissues_dseg.nii.gz
 cohort-44/tpl-dhcpVol_cohort-44_desc-tissues_probseg.nii.gz	cohort-44/tpl-dhcpVol_cohort-44_res-1_desc-tissues_probseg.nii.gz
+tpl-dhcpVol_dseg.json	n/a
+tpl-dhcpVol_probseg.json	n/a
