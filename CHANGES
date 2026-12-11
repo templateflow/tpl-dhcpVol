@@ -1,0 +1,14 @@
+## Fri Dec 11 00:00:00 2026 - T1w and T2w values from the authors' files; codes; label storage
+The 18 T1w and T2w images hold the authors' values again: the int16 whole numbers from 0 to
+10000 of mean/ga_<N>/template_t1.nii.gz and template_t2.nii.gz in the dHCP volumetric atlas
+(https://gin.g-node.org/BioMedIA/dhcp-volumetric-atlas-groupwise,
+https://doi.org/10.12751/g-node.d2b353), flipped from LAS to RAS as before and stored without
+scaling (scripts/restore_anat.py). The copies of 2024 stored them as int16 with scl_slope 0.15259
+and scl_inter 5000.076, so they read up to 0.0763 off those values.
+The sform and qform of all 63 images now carry code 5 (template) instead of 4 (MNI152): the
+atlas has a coordinate system of its own, which all its weeks share, not MNI-152's.
+scripts/set_xform_codes.py changes only those two header fields.
+The 18 discrete segmentations (desc-structures and desc-tissues) are stored as int16 without
+scaling instead of uint8 (scripts/set_storage.py), the storage of every TemplateFlow
+segmentation; their labels are the same. The masks and the probabilistic segmentations keep
+their data bit for bit.
