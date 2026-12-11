@@ -1,0 +1,88 @@
+index	name	color
+1	Hippocampus left	#ff0000
+2	Hippocampus right	#00ff00
+3	Amygdala left	#ffff00
+4	Amygdala right	#0000ff
+5	Anterior temporal lobe, medial part left GM	#ffffff
+6	Anterior temporal lobe, medial part right GM	#ffffff
+7	Anterior temporal lobe, lateral part left GM	#ff0000
+8	Anterior temporal lobe, lateral part right GM	#ffffff
+9	Gyri parahippocampalis et ambiens anterior part left GM	#07ff07
+10	Gyri parahippocampalis et ambiens anterior part right GM	#ffff07
+11	Superior temporal gyrus, middle part left GM	#0707ff
+12	Superior temporal gyrus, middle part right GM	#ff07ff
+13	Medial and inferior temporal gyri anterior part left GM	#07ffff
+14	Medial and inferior temporal gyri anterior part right GM	#f8f8f8
+15	Lateral occipitotemporal gyrus, gyrus fusiformis anterior part left GM	#ff0e0e
+16	Lateral occipitotemporal gyrus, gyrus fusiformis anterior part right GM	#0eff0e
+17	Cerebellum left	#ffff0e
+18	Cerebellum right	#0e0eff
+19	Brainstem, spans the midline	#ff0eff
+20	Insula right GM	#0effff
+21	Insula left GM	#f1f1f1
+22	Occipital lobe right GM	#ff1515
+23	Occipital lobe left GM	#15ff15
+24	Gyri parahippocampalis et ambiens posterior part right GM	#ffff15
+25	Gyri parahippocampalis et ambiens posterior part left GM	#1515ff
+26	Lateral occipitotemporal gyrus, gyrus fusiformis posterior part right GM	#ff15ff
+27	Lateral occipitotemporal gyrus, gyrus fusiformis posterior part left GM	#15ffff
+28	Medial and inferior temporal gyri posterior part right GM	#eaeaea
+29	Medial and inferior temporal gyri posterior part left GM	#ff1c1c
+30	Superior temporal gyrus, posterior part right GM	#1cff1c
+31	Superior temporal gyrus, posterior part left GM	#ffff1c
+32	Cingulate gyrus, anterior part right GM	#1c1cff
+33	Cingulate gyrus, anterior part left GM	#ff1cff
+34	Cingulate gyrus, posterior part right GM	#1cffff
+35	Cingulate gyrus, posterior part left GM	#e3e3e3
+36	Frontal lobe right GM	#ff2323
+37	Frontal lobe left GM	#23ff23
+38	Parietal lobe right GM	#ffff23
+39	Parietal lobe left GM	#2323ff
+40	Caudate nucleus right	#ff23ff
+41	Caudate nucleus left	#23ffff
+42	Thalamus right, high intensity part in T2	#dcdcdc
+43	Thalamus left, high intensity part in T2	#ff2a2a
+44	Subthalamic nucleus right	#2aff2a
+45	Subthalamic nucleus left	#ffff2a
+46	Lentiform Nucleus right	#2a2aff
+47	Lentiform Nucleus left	#ff2aff
+48	Corpus Callosum	#2affff
+49	Lateral Ventricle left	#963296
+50	Lateral Ventricle right	#ff3131
+51	Anterior temporal lobe, medial part left WM	#ffffff
+52	Anterior temporal lobe, medial part right WM	#ffffff
+53	Anterior temporal lobe, lateral part left WM	#ff0000
+54	Anterior temporal lobe, lateral part right WM	#ffffff
+55	Gyri parahippocampalis et ambiens anterior part left WM	#07ff07
+56	Gyri parahippocampalis et ambiens anterior part right WM	#ffff07
+57	Superior temporal gyrus, middle part left WM	#0707ff
+58	Superior temporal gyrus, middle part right WM	#ff07ff
+59	Medial and inferior temporal gyri anterior part left WM	#07ffff
+60	Medial and inferior temporal gyri anterior part right WM	#f8f8f8
+61	Lateral occipitotemporal gyrus, gyrus fusiformis anterior part left WM	#ff0e0e
+62	Lateral occipitotemporal gyrus, gyrus fusiformis anterior part right WM	#0eff0e
+63	Insula right WM	#0effff
+64	Insula left WM	#f1f1f1
+65	Occipital lobe right WM	#ff1515
+66	Occipital lobe left WM	#15ff15
+67	Gyri parahippocampalis et ambiens posterior part right WM	#ffff15
+68	Gyri parahippocampalis et ambiens posterior part left WM	#1515ff
+69	Lateral occipitotemporal gyrus, gyrus fusiformis posterior part right WM	#ff15ff
+70	Lateral occipitotemporal gyrus, gyrus fusiformis posterior part left WM	#15ffff
+71	Medial and inferior temporal gyri posterior part right WM	#eaeaea
+72	Medial and inferior temporal gyri posterior part left WM	#ff1c1c
+73	Superior temporal gyrus, posterior part right WM	#1cff1c
+74	Superior temporal gyrus, posterior part left WM	#ffff1c
+75	Cingulate gyrus, anterior part right WM	#1c1cff
+76	Cingulate gyrus, anterior part left WM	#ff1cff
+77	Cingulate gyrus, posterior part right WM	#1cffff
+78	Cingulate gyrus, posterior part left WM	#e3e3e3
+79	Frontal lobe right WM	#ff2323
+80	Frontal lobe left WM	#23ff23
+81	Parietal lobe right WM	#ffff23
+82	Parietal lobe left WM	#2323ff
+83	CSF	#9279ff
+84	Extra-cranial background	#ff0000
+85	Intra-cranial background	#ff0000
+86	Thalamus right, low intensity part in T2	#dcdcdc
+87	Thalamus left, low intensity part in T2	#ff2a2a
